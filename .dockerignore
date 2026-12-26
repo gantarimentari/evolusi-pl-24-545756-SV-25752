@@ -23,4 +23,4 @@ database/*.sqlite-*
 .vercel
 .vscode
 .idea
- 
+public/hot
